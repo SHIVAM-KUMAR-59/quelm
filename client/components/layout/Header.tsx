@@ -30,8 +30,8 @@ const Header = () => {
         {user && (
           <>
             <span className="text-sm text-muted-foreground">{user.name}</span>
-            <Button variant="ghost" size="icon" onClick={logout} title="Sign out">
-              <LogOut className="h-4 w-4" />
+            <Button variant="ghost" size="icon" onClick={logout} title="Sign out" className="hover:bg-foreground/10 dark:hover:bg-foreground/10 cursor-pointer group">
+              <LogOut className="h-4 w-4 group-hover:text-red-300" />
             </Button>
           </>
         )}

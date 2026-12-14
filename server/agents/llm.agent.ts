@@ -45,7 +45,7 @@ export class LLMAgent extends BaseAgent {
 
     // Call Groq with the interpolated prompt
     const response = await groqClient.chat.completions.create({
-      model: typedConfig.model ?? "llama-3.3-70b-versatile",
+      model: typedConfig.model ?? "openai/gpt-oss-20b",
       messages: [{ role: "user", content: interpolatedPrompt }],
       max_tokens: typedConfig.maxTokens ?? 1000,
       temperature: typedConfig.temperature ?? 0.7,
